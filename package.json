@@ -1,0 +1,12 @@
+{
+  "name": "eliterigs",
+  "version": "1.0.0",
+  "description": "EliteRigs - High-performance custom PC build configurator",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.18.2"
+  }
+}

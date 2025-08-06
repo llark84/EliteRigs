@@ -1,0 +1,10 @@
+{
+  "cpus": [
+    { "id": "cpu1", "name": "AMD Ryzen 7 7800X3D", "price": 399 },
+    { "id": "cpu2", "name": "Intel Core i7-14700K", "price": 419 }
+  ],
+  "gpus": [
+    { "id": "gpu1", "name": "NVIDIA RTX 4080 Super", "price": 999 },
+    { "id": "gpu2", "name": "AMD Radeon RX 7900 XTX", "price": 949 }
+  ]
+}
